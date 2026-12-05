@@ -1,4 +1,4 @@
-## Junior in High School
+![GitHub Streak](https://streak-stats.demolab.com?user=everettwhidden)
 
 <!--
 **everettwhidden/everettwhidden** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
