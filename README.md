@@ -1,3 +1,4 @@
+![Profile views](https://komarev.com/ghpvc/?username=everettwhidden)
 ![GitHub Streak](https://streak-stats.demolab.com?user=everettwhidden)
 
 <!--
